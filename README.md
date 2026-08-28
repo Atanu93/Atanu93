@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # 💫 About Me:
 Building projects with Next.js and exploring full-stack AI-powered web applications<br>Open-source MERN stack projects, React.js applications, and AI-integrated web development<br>PostgreSQL, Docker, system design, and advanced cloud deployment strategies<br>Next.js, PostgreSQL, Docker, and advanced React patterns<br>MERN Stack, React.js, Node.js, REST APIs, JWT Authentication, Real-Time Apps with Socket.io, and Generative AI<br>I integrated both Stripe and Razorpay payment gateways into a healthcare app and built a real-time chat platform — all as a fresher before graduating!
 
